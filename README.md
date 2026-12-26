@@ -145,3 +145,5 @@ assistance (Hermes Agent and Proof Finder, including automated proof workers
 and six adversarial manuscript review passes). David Tarkenton is the human
 author and responsible maintainer. No independent human peer review is claimed.
 See [formalization.yaml](formalization.yaml) for the full structured disclosure.
+
+See [manuscript terms](LICENSE-paper.md) for the preprint. The code license is unchanged.
