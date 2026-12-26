@@ -2,7 +2,9 @@
 
 **David Tarkenton** · December 17, 2026
 
-**[Read the paper (PDF, 34 pages)](paper.pdf)** · [Lean statements](Challenge.lean) · [Proofs](Main.lean)
+**[Read the paper (PDF, 34 pages)](paper.pdf)** · [Zenodo](https://zenodo.org/records/25646917) · [Lean statements](Challenge.lean) · [Proofs](Main.lean)
+
+Preprint DOI [10.5281/zenodo.25646917](https://doi.org/10.5281/zenodo.25646917)
 
 Lean 4.35.0 · Mathlib `56a005855ea17e0b0958f73ec801ae140b0a1679` · [Code license (Apache-2.0)](LICENSE)
 
